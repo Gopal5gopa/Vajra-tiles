@@ -1,0 +1,6 @@
+{
+  "name": "VAJRA Tile Adhesive & Construction Chemicals",
+  "description": "Official business platform for VAJRA Tile Adhesive, Tile Wash, Grout Cleaner, Tile Grout, and Waterproofing solutions with product catalog, enquiry management, and admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
